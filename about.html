@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>про нас — kino.hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="top">
+    <a class="logo" href="index.html">kino.hub</a>
+    <nav>
+      <a href="index.html">головна</a>
+      <a href="catalog.html">каталог</a>
+      <a href="catalog.html#scifi">sci-fi</a>
+      <a href="catalog.html#action">екшн</a>
+      <a href="about.html">про нас</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="sec about">
+      <div>
+        <h1>про проєкт</h1>
+        <p>зробив невеликий сайт про фільми на 3 сторінках з одним спільним <code>style.css</code> (без інлайн-стилів).</p>
+        <ul class="list">
+          <li>фіксоване меню + плавний скрол</li>
+          <li>картки на flex + бейджі</li>
+          <li>залито на github pages</li>
+        </ul>
+      </div>
+      <form class="form" action="#" method="post">
+        <h2>скинути фільм</h2>
+        <label for="n">нік або ім'я</label>
+        <input id="n" type="text" placeholder="наприклад, саня" required>
+        <label for="e">email</label>
+        <input id="e" type="email" placeholder="you@mail.com" required>
+        <label for="m">що додати?</label>
+        <textarea id="m" rows="4" placeholder="назва фільму або відгук..." required></textarea>
+        <button class="btn" type="submit">відправити</button>
+      </form>
+    </section>
+  </main>
+  <footer class="foot">kino.hub • контакти</footer>
+</body>
+</html>
